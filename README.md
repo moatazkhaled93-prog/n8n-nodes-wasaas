@@ -35,7 +35,7 @@ For local development against this repo before publishing, `npm link` it into yo
 
 ## Credentials setup (Auth)
 
-1. Sign up at [wasaas.org](https://wasaas.org/register) — [7-day free trial, no card](https://wasaas.org?ref=github-n8n-nodes-wasaas).
+1. Sign up at [wasaas.org](https://wasaas.org/register?utm_source=github&utm_medium=readme&utm_campaign=n8n-nodes-wasaas) — [free Developer Sandbox, no card, no time limit](https://wasaas.org?ref=github-n8n-nodes-wasaas).
 2. Go to **API Keys** and click **Create API Key**. Copy the key — it starts with `wsa_` and is shown only once.
 3. In n8n, create a new credential of type **Wasaas API**:
    - **API Key**: paste the `wsa_...` key.
@@ -101,9 +101,9 @@ Use `id` as your idempotency key — Wasaas retries a failed delivery up to 5 ti
 
 ## Get started
 
-**[Free 7-day trial, no card required →](https://wasaas.org?ref=github-n8n-nodes-wasaas)**
+**[Free Developer Sandbox, no card, no time limit →](https://wasaas.org/register?utm_source=github&utm_medium=readme&utm_campaign=n8n-nodes-wasaas)** — paid plans from $9/month (Solo: 1 WhatsApp number, 1,000 messages/month).
 
-Full API reference, rate limits, error codes and the webhook spec: **[wasaas.org/docs](https://wasaas.org/docs)**
+Full API reference, rate limits, error codes and the webhook spec: **[wasaas.org/docs](https://wasaas.org/docs?utm_source=github&utm_medium=readme&utm_campaign=n8n-nodes-wasaas)**
 
 ## Error handling
 
